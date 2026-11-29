@@ -40,3 +40,8 @@
 Implemented: clinics data model, manager/doctor roles, invitations, team management + doctor profiles, patient assignment/filters, server-side transfer with audit, clinic page + logo, role-based navigation and dashboards, new Firestore/Storage rules (draft), indexes, migration script (dry-run default).
 NOT verified here (sandbox without network): `npm install`, `npm run lint`, `npm run build`, rules Emulator tests, any run against real Firebase. Only a partial stub-based `tsc` pass was done.
 Not implemented: automatic invitation e-mails, rules unit tests, merging several legacy accounts into one clinic (each becomes its own clinic).
+
+## Platform owner dashboard — status
+Implemented: /admin overview (real counts, revenue from confirmed payments, growth, alerts), clinics list + details (managers, doctors, stats), plans, subscriptions, payments, manual status labels with mandatory reason, platformAudit. No automatic action of any kind; no change to clinic access.
+Not verified (no network in sandbox): npm install/lint/build, running against Firebase. Partial stub typecheck only.
+Not implemented: creating a clinic/manager from the admin panel, permanent delete, payment gateway.

@@ -7,6 +7,8 @@ import {
   Flag,
   LayoutDashboard,
   Building2,
+  CreditCard,
+  Package,
   Library,
   Settings,
   Shapes,
@@ -52,7 +54,10 @@ export function navFor(role: "manager" | "doctor" | null): NavItem[] {
 
 export const adminNavItems: NavItem[] = [
   { href: "/admin", label: "نظرة عامة", icon: ShieldCheck, primaryOnMobile: true },
-  { href: "/admin/doctors", label: "الدكاترة", icon: UserCog, primaryOnMobile: true },
+  { href: "/admin/clinics", label: "العيادات", icon: Building2, primaryOnMobile: true },
+  { href: "/admin/payments", label: "المدفوعات", icon: CreditCard, primaryOnMobile: true },
+  { href: "/admin/plans", label: "الباقات", icon: Package },
+  { href: "/admin/doctors", label: "الحسابات", icon: UserCog },
   { href: "/admin/exercises", label: "المكتبة العامة", icon: Library, primaryOnMobile: true },
   { href: "/admin/categories", label: "التصنيفات", icon: Shapes },
   { href: "/admin/reports", label: "البلاغات", icon: Flag },
