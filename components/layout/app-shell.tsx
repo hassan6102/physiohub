@@ -17,7 +17,7 @@ export function AppShell({ children, variant = "doctor" }: { children: React.Rea
     if (loading) return;
     if (!user) router.replace("/login");
     else if (variant === "admin") { if (!isAdmin) router.replace("/dashboard"); }
-    else if (!clinicId) router.replace("/setup");
+    else if (!clinicId) router.replace(isAdmin ? "/admin" : "/setup");
   }, [loading, user, isAdmin, clinicId, variant, router]);
 
   // Client-side guard is UX only; data access is enforced by Firestore rules and server routes.

@@ -44,6 +44,8 @@ export async function POST(req: Request) {
       address: "",
       createdBy: token.uid,
       createdAt: FieldValue.serverTimestamp(),
+      // administrative label only: it does not limit what the clinic can do (the platform owner decides)
+      status: "pending_payment",
     });
     batch.set(
       userRef,
